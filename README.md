@@ -1,4 +1,4 @@
- I'm Khushi Daharwal
+# Hi, I'm Khushi Daharwal 👋
 
 ### Aspiring DevOps & Cloud Engineer | MCA Student
 
